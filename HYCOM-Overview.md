@@ -39,51 +39,50 @@ Initial results from HYCOM simulations emphasizing model development and validat
 
 Bleck, R., 1998: Ocean modeling in isopycnic coordinates. Chapter 18 in Ocean Modeling and Parameterization, E. P. Chassignet and J. Verron, Eds., NATO Science Series C: Mathematical and Physical Sciences, Vol. 516, Kluwer Academic Publishers, 4223-448.
 
-Bleck, R., 2002: An oceanic general circulation model framed in hybrid isopycnic-Cartesian coordinates. Ocean Modeling, 4, 55-88.
+Bleck, R., 2002: An oceanic general circulation model framed in hybrid isopycnic-Cartesian coordinates. _Ocean Modeling_, 4, 55-88.
 
-Bleck, R., C. Rooth, D. Hu, and L. T. Smith, 1992: Ventilation patterns and mode water formation in a wind- and thermodynamically driven isopycnic coordinate model of the North Atlantic. J. Phys. Oceanogr., 22, 1486-1505.
+Bleck, R., C. Rooth, D. Hu, and L. T. Smith, 1992: Ventilation patterns and mode water formation in a wind- and thermodynamically driven isopycnic coordinate model of the North Atlantic. _J. Phys. Oceanogr._, 22, 1486-1505.
 
 Canuto, V. M., 2000: Ocean turbulence: A model with shear, stratification, and salinity. NASA Goddard Institute for Space Studies, Unpublished manuscript.
 
-Chassignet, E. P., L. T. Smith, R. Bleck, and F. O. Bryan, 1996: A model comparison: numerical simulations of the North and Equatorial Atlantic oceanic circulation in depth and isopycnic coordinates. J. Phys. Oceanogr., 26, 1849-1867.
+Chassignet, E. P., L. T. Smith, R. Bleck, and F. O. Bryan, 1996: A model comparison: numerical simulations of the North and Equatorial Atlantic oceanic circulation in depth and isopycnic coordinates. _J. Phys. Oceanogr._, 26, 1849-1867.
 
 Chassignet, E. P., L. Smith, G. R. Halliwell, and R. Bleck, 2001: North Atlantic simulations with the hybrid coordinate ocean model (HYCOM): Impact of the vertical coordinate choice and resolution, reference density, and thermobaricity. To be submitted to (currently undecided).
 
-Gaspar, Ph., 1988: Modeling the seasonal cycle of the upper ocean. J. Phys. Oceanogr., 18, 161-180.
+Gaspar, Ph., 1988: Modeling the seasonal cycle of the upper ocean. _J. Phys. Oceanogr._, 18, 161-180.
 
 Halliwell, G. R., Jr., 1997: Simulation of decadal/interdecadal variability the North Atlantic driven by the anomalous wind field. Proceedings, Seventh Conference on Climate Variations, Long Beach, CA, 97-102.
 
-Halliwell, G. R., Jr., 1998: Simulation of North Atlantic decadal/multi-decadal winter SST anomalies driven by basin-scale atmospheric circulation anomalies. J. Phys. Oceanogr., 28, 5-21.
+Halliwell, G. R., Jr., 1998: Simulation of North Atlantic decadal/multi-decadal winter SST anomalies driven by basin-scale atmospheric circulation anomalies. _J. Phys. Oceanogr._, 28, 5-21.
 
-Halliwell, Jr., G. R., 2001: Evaluation of vertical coordinate and vertical mixing algorithms in the hybrid-coordinate ocean model (HYCOM). To be submitted to Ocean Modeling.
+Halliwell, Jr., G. R., 2001: Evaluation of vertical coordinate and vertical mixing algorithms in the hybrid-coordinate ocean model (HYCOM). To be submitted to _Ocean Modeling_.
 
 Halliwell, G. R., Jr., R. Bleck, and E. Chassignet, 1998: Atlantic Ocean simulations performed using a new hybrid-coordinate ocean model. EOS, Fall 1998 AGU Meeting.
 
 Halliwell, G .R, R. Bleck,  E. P. Chassignet, and L.T. Smith, 2000: mixed layer model validation in Atlantic Ocean simulations using the Hybrid Coordinate Ocean Model (HYCOM). EOS, 80, OS304.
 
-Hu, D., 1996: On the sensitivity of thermocline depth and meridional heat transport to vertical diffusivity in OGCMs. J. Phys. Oceanogr., 26, 1480-1494.
+Hu, D., 1996: On the sensitivity of thermocline depth and meridional heat transport to vertical diffusivity in OGCMs. _J. Phys. Oceanogr._, 26, 1480-1494.
 
-Hu, D., 1997: Global-scale water masses, meridional circulation, and heat transport simulated with a global isopycnic ocean model. J. Phys. Oceanogr., 27, 96-120.
+Hu, D., 1997: Global-scale water masses, meridional circulation, and heat transport simulated with a global isopycnic ocean model. _J. Phys. Oceanogr._, 27, 96-120.
 
-Large, W. G., J. C. Mc Williams, and S. C. Doney, 1994: Oceanic vertical mixing: a review and a model with a nonlocal boundary layer parameterization. Rev. Geophys. 32, 363-403.
+Large, W. G., J. C. Mc Williams, and S. C. Doney, 1994: Oceanic vertical mixing: a review and a model with a nonlocal boundary layer parameterization. _Rev. Geophys_. 32, 363-403.
 
-Large, W. G., G. Danabasoglu, S. C. Doney, and J. C. McWilliams, 1997: Sensitivity to surface forcing and boundary layer mixing in a global ocean model: annual-mean climatology. J. Phys. Oceanogr., 27, 2418-2447. 
+Large, W. G., G. Danabasoglu, S. C. Doney, and J. C. McWilliams, 1997: Sensitivity to surface forcing and boundary layer mixing in a global ocean model: annual-mean climatology. _J. Phys. Oceanogr._, 27, 2418-2447. 
 
-
-Marsh, R., M. J. Roberts, R. A. Wood, and A. L. New, 1996: An intercomparison of a Bryan-Cox-type ocean model and an isopycnic ocean model, part II: the subtropical gyre and meridional heat transport. J. Phys. Oceanogr., 26, 1528-1551.
+Marsh, R., M. J. Roberts, R. A. Wood, and A. L. New, 1996: An intercomparison of a Bryan-Cox-type ocean model and an isopycnic ocean model, part II: the subtropical gyre and meridional heat transport. _J. Phys. Oceanogr._, 26, 1528-1551.
 
 Mellor, G. L., 1998: Users Guide for a Three-Dimensional, Primitive Equation Numerical Ocean Model. Available on the Princeton Ocean Model web site.
 
-Mellor, G. L. and Yamada, T., 1982: Development of a turbulence closure model for geophysical fluid problems. Rev. Geophys. Space Phys., 20, 851-875.
+Mellor, G. L. and Yamada, T., 1982: Development of a turbulence closure model for geophysical fluid problems. Rev. Geophys. _Space Phys._, 20, 851-875.
 
-New, A. and R. Bleck, 1995: An isopycnic model of the North Atlantic, Part II: interdecadal variability of the subtropical gyre. J. Phys. Oceanogr., 25, 2700-2714.
+New, A. and R. Bleck, 1995: An isopycnic model of the North Atlantic, Part II: interdecadal variability of the subtropical gyre. _J. Phys. Oceanogr._, 25, 2700-2714.
 
-New, A., R. Bleck, Y. Jia, R. Marsh, M. Huddleston, and S. Barnard, 1995: An isopycnic model of the North Atlantic, Part I: model experiments. J. Phys. Oceanogr., 25, 2667-2699.
+New, A., R. Bleck, Y. Jia, R. Marsh, M. Huddleston, and S. Barnard, 1995: An isopycnic model of the North Atlantic, Part I: model experiments. _J. Phys. Oceanogr._, 25, 2667-2699.
 
 Niiler, P.P. and E. B. Kraus, 1977: One-dimensional models. In Modeling and Prediction of the Upper Layers of the Ocean, E. B. Kraus, Editor. Pergamon, New York, 143-172
 
-Price, J. F., R. A. Weller, and R. Pinkel, 1986: Diurnal cycling: Observations and models of the upper ocean response to diurnal heating, cooling, and wind mixing. J. Geophys. Res., 91, 8411-8427. 
+Price, J. F., R. A. Weller, and R. Pinkel, 1986: Diurnal cycling: Observations and models of the upper ocean response to diurnal heating, cooling, and wind mixing. _J. Geophys. Res._, 91, 8411-8427. 
 
-Roberts, M. J., R. Marsh, A. L. New, and R. A. Wood, 1996: An intercomparison of a Bryan-Cox-type ocean model and an isopycnic ocean model, part I: the subpolar gyre and high-latitude processes. J. Phys. Oceanogr., 26, 1495-1527.
+Roberts, M. J., R. Marsh, A. L. New, and R. A. Wood, 1996: An intercomparison of a Bryan-Cox-type ocean model and an isopycnic ocean model, part I: the subpolar gyre and high-latitude processes. _J. Phys. Oceanogr._, 26, 1495-1527.
 
-Smith, L.T., E.P. Chassignet, R. Bleck, and G.R. Halliwell, 2000: A hybrid-coordinate open-boundary-condition regional model for the Inter-American Seas. EOS, 80, OS71.
+Smith, L.T., E.P. Chassignet, R. Bleck, and G.R. Halliwell, 2000: A hybrid-coordinate open-boundary-condition regional model for the Inter-American Seas. _EOS_, 80, OS71.
