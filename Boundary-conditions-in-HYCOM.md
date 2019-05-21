@@ -27,3 +27,41 @@ Concerning item 3, Browning and Kreiss (1982, 1986) suggest that well-posed boun
 
 Consider a simple hyperbolic system describing gravity wave propagation in a shallow fluid layer moving at speed _U_:
 
+![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq2.JPG)
+
+There are two sets of characteristics in this problem; their respective slopes in the _x,t_ plane are
+
+![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq3.JPG)
+
+where ![](![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/cRSgH.JPG)) is the gravity wave phase speed. Following the characteristics in _x,t_ space is equivalent to tracking gravity waves that propagate upstream and downstream through the moving fluid.
+
+The o.d.e.’s obtained by transforming _x,t_ derivatives in the set of p.d.e.’s in (2) into derivatives taken along characteristics are
+
+![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq4.JPG)
+
+where 1/cgH= and subscript s denotes differentiation along a characteristic. After integration over s, these equations state that 1uch+ and 1uch−, respectively, are constant along the two sets of characteristics. The solution at a given point ,xt can therefore be constructed by superimposing ,uh combinations carried along the two characteristics intersecting at ,xt. This applies to interior as well as boundary points.
+
+Let 00cU>?. On the upstream or “western” boundary, two characteristics, 0Uc+ going from west to east and 0Uc− going from east to west, bring in information from the exterior (provided by observations or a coarse-mesh model) and from the interior, respectively. The combination of these two characteristics yields the final boundary values of u and h. If superscript o denotes values obtained from the outer coarse-mesh model or data, i denotes values from the inner, fine-mesh model, and * denotes the actual boundary values, we have
+
+![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq5.JPG)
+
+This is a system of two equations for the two sought-after boundary values *,*uh. The solutions are
+
+![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq6.JPG)
+
+Boundary conditions for the case 00U< and the eastern boundary are analogous. If the model contains thermodynamic variables satisfying conservation laws dominated by advection processes, the method of characteristics suggests that these variables should be updated by coarse mesh fields or data at inflow points, and from within the model at outflow points.
+
+Concerning item 5 above, prescribing the mass flux across boundaries is the most direct way to stabilize the time-mean circulation in subbasins forced by strong inflow/outflow. Concerning item 6 above, nudging is performed by replacing a grid point value φ by a linear combination of φ and a prescribed value bφ
+
+![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq7.JPG)
+
+If nudging is performed in a finite-width sponge zone, the weight w should gradually increase from zero in the interior of the domain to a finite value 1≤ at the boundary. The width of the sponge zone where 0w> and the rate at which w increases toward the boundary is best determined by experimentation.
+
+The same goes for the viscosity enhancement factor and the damping factor applied to the layer thickness tendency. The damping factor should increase from near-zero at the domain boundary to a value of 1 at the inner edge of the sponge zone. Viscosity may be increased stepwise to as much as 5 or even 10 times its value outside the sponge zone.
+
+## References
+Browning, G. L. and Kreiss, H.-O., 1982: Initialization of the shallow water equations with open boundaries by the bounded derivative method. _Tellus_, 34, 334-351.
+
+Browning, G. L. and Kreiss, H.-O., 1986: Scaling and computation of smooth atmospheric motions. _Tellus_, 38A, 295-313.
+
+Oliger, J. and A. Sundstrom, 1978: Theoretical and practical aspects of some initial boundary value problems in fluid mechanics. _SIAM Appl. Math._, 35, 419-446
