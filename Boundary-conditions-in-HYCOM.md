@@ -3,7 +3,7 @@ HYCOM versions 1.0 and 2.0 are equipped with two types of boundary conditions: N
 ## Relaxation Boundary Conditions
 HYCOM 1.0/2.0 contains a simple Newtonian relaxation scheme that can be used for sponge boundary zones, or more generally for relaxation to climatology within any model subdomain specified by the user. Within relaxation boundary zones, temperature, salinity, and vertical coordinate pressure levels are updated as follows for each time step:
 
-Insert Equation 1
+![Equation 1](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq1.JPG)
 
 where the hat denotes Levitus climatology, k is the layer or interface number, and 1μ− is the relaxation time scale. The user specifies the values of 1μ− at each grid point, setting it to nonzero values where relaxation is to be performed. This results in a two-dimensional mask that defines the relaxation zones. Software is provided with HYCOM 1.0/2.0 that first horizontally interpolated Levitus climatology to model grid points at the original z levels, then transforms these vertical profiles to isopycnic coordinates at each model grid point. Thus, the profiles of μT, $S, and μp used in (1) are isopycnic beneath the surface mixed layer.When HYCOM is run with isopycnic vertical coordinates (MICOM mode), temperature and salinity are both relaxed in the non-isopycnic mixed layer (layer 1) while salinity only is relaxed in deeper layers with temperature diagnosed from the equation of state to preserve the isopycnic reference density. 
 
