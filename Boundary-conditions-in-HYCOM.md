@@ -12,3 +12,18 @@ When HYCOM is run with isopycnic vertical coordinates (MICOM mode), temperature 
 Due to the fundamental ill posedness of the open boundary value problem in hydrostatic models (e.g. Oliger and Sundstrom, 1978), limited-area modeling with the primitive equations is more an art than a science. Open boundary conditions that have worked reasonably well in MICOM, and that have been adapted for HYCOM, are discussed here.
 
 The main features of the open boundary scheme are as follows:
+1. No distinction is made between inflow and outflow boundaries.
+1. Boundary conditions for the barotropic and baroclinic mode are formulated separately.
+1. The well-posed boundary conditions developed by Browning and Kreiss (1982, 1986), which work well in single-layer, shallow-water models, are applied to the barotropic mode, specifically the pressure field and normal velocity component.
+1. Barotropic tangential velocity components are prescribed.
+1. Baroclinic velocities normal to the boundary, as well as total (barotropic plus baroclinic) mass fluxes, are prescribed.
+1. Baroclinic tangential velocity components are nudged toward prescribed values.
+1. Other boundary conditions for the baroclinic mode are applied not only at points directly on the boundary, but in a finite-width “sponge” zone. They include interface pressure nudging, damping of the tendency term in the continuity equation, and enhanced viscosity in the momentum equations.
+
+## Details
+The approach in item 1 above is taken in recognition of the fact that, regardless of the direction of the physical flow, information generally passes through the boundary in both directions. Making a distinction between inflow and outflow boundaries is therefore justified only with regard to advection of material properties, such as temperature, salinity, and potential vorticity.
+
+Concerning item 3, Browning and Kreiss (1982, 1986) suggest that well-posed boundary conditions for modeling fluid flow in open domains can be derived from the theory of characteristics. In the case of two independent variables _x,t_ characteristics are curves _x(t)_, which, if used as coordinate axes, reduce a set of coupled p.d.e.’s to a set of uncoupled o.d.e.’s.They arise during attempts to construct, through Taylor series expansion, the solution of a system of p.d.e.’s in the vicinity of a boundary curve in _x,t_ space along which the dependent variables and their normal derivatives are prescribed. Specifically, characteristics are curves that are unsuitable as boundary curves because the Taylor series coefficients cannot be uniquely determined from conditions prescribed along these curves.
+
+Consider a simple hyperbolic system describing gravity wave propagation in a shallow fluid layer moving at speed _U_:
+
