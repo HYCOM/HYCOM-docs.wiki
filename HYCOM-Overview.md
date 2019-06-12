@@ -29,11 +29,11 @@ water column with an abrupt but smooth transition between the vigorous mixing in
 * surface.pdf (surface fluxes, including penetrating shortwave radiation)
 * vdiff.pdf (solution of vertical diffusion equation)
 
-  These documents focus on algorithms that are unique to HYCOM or that have been significantly modified from MICOM. The user should consult MICOM documentation for information on other algorithms such as the continuity equation, barotropic momentum equation, advection algorithm, and vertical mode splitting. 
+These documents focus on algorithms that are unique to HYCOM or that have been significantly modified from MICOM. The user should consult MICOM documentation for information on other algorithms such as the continuity equation, barotropic momentum equation, advection algorithm, and vertical mode splitting. 
 
-  These documents do not provide information on how to set up and run the model, and do not provide information on computer issues such as parallelization and file formats. This information is provided on README files provided with the model code.
+These documents do not provide information on how to set up and run the model, and do not provide information on computer issues such as parallelization and file formats. This information is provided on README files provided with the model code.
 
-  Initial results from HYCOM simulations emphasizing model development and validation are presented in three complementary papers. Rainer Bleck conducts basic tests of HYCOM performance, in particular the vertical coordinate adjustment algorithm (Bleck, 2001). George Halliwell evaluates the performance of different vertical mixing algorithms in conjunction with the vertical coordinate adjustment algorithm in a low-resolution simulation of the Atlantic Ocean (Halliwell, 2001). Finally, Chassignet et al. (2001) evaluate the vertical coordinate algorithm in conjunction with model resolution, reference density, and thermobaricity.
+Initial results from HYCOM simulations emphasizing model development and validation are presented in three complementary papers. Rainer Bleck conducts basic tests of HYCOM performance, in particular the vertical coordinate adjustment algorithm (Bleck, 2001). George Halliwell evaluates the performance of different vertical mixing algorithms in conjunction with the vertical coordinate adjustment algorithm in a low-resolution simulation of the Atlantic Ocean (Halliwell, 2001). Finally, Chassignet et al. (2001) evaluate the vertical coordinate algorithm in conjunction with model resolution, reference density, and thermobaricity.
 
 ## References
 
