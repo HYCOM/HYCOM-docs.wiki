@@ -43,7 +43,7 @@ where ![c=RSgH](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images
 
 where ![Equation 3](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/c1RSgH.JPG) and subscript _s_ denotes differentiation along a characteristic. After integration over s, these equations state that _u + c<sub>1</sub>h_ and _u - c<sub>1</sub>h_, respectively, are constant along the two sets of characteristics. The solution at a given point _x,t_ can therefore be constructed by superimposing ,uh combinations carried along the two characteristics intersecting at _x,t_. This applies to interior as well as boundary points.
 
-Let _c>>U<sub>0</sub>>0_. On the upstream or “western” boundary, two characteristics, _U<sub>0</sub>-c_ going from west to east and 0Uc− going from east to west, bring in information from the exterior (provided by observations or a coarse-mesh model) and from the interior, respectively. The combination of these two characteristics yields the final boundary values of _u_ and _h_. If superscript o denotes values obtained from the outer coarse-mesh model or data, _i_ denotes values from the inner, fine-mesh model, and * denotes the actual boundary values, we have
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Let _c>>U<sub>0</sub>>0_. On the upstream or “western” boundary, two characteristics, _U<sub>0</sub>-c_ going from west to east and 0Uc− going from east to west, bring in information from the exterior (provided by observations or a coarse-mesh model) and from the interior, respectively. The combination of these two characteristics yields the final boundary values of _u_ and _h_. If superscript o denotes values obtained from the outer coarse-mesh model or data, _i_ denotes values from the inner, fine-mesh model, and * denotes the actual boundary values, we have
 
 ![Equation 5](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq5.JPG)
 
@@ -53,13 +53,13 @@ This is a system of two equations for the two sought-after boundary values _u*,h
 
 Boundary conditions for the case _U<sub>0</sub><0_ and the eastern boundary are analogous. If the model contains thermodynamic variables satisfying conservation laws dominated by advection processes, the method of characteristics suggests that these variables should be updated by coarse mesh fields or data at inflow points, and from within the model at outflow points.
 
-Concerning item 5 above, prescribing the mass flux across boundaries is the most direct way to stabilize the time-mean circulation in subbasins forced by strong inflow/outflow. Concerning item 6 above, nudging is performed by replacing a grid point value φ by a linear combination of φ and a prescribed value φ_<sub>b</sub>_.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concerning item 5 above, prescribing the mass flux across boundaries is the most direct way to stabilize the time-mean circulation in subbasins forced by strong inflow/outflow. Concerning item 6 above, nudging is performed by replacing a grid point value φ by a linear combination of φ and a prescribed value φ_<sub>b</sub>_.
 
 ![Equation 7](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/BC-Eq7.JPG)
 
 If nudging is performed in a finite-width sponge zone, the weight _w_ should gradually increase from zero in the interior of the domain to a finite value ≤1 at the boundary. The width of the sponge zone where _w>0_ and the rate at which w increases toward the boundary is best determined by experimentation.
 
-The same goes for the viscosity enhancement factor and the damping factor applied to the layer thickness tendency. The damping factor should increase from near-zero at the domain boundary to a value of 1 at the inner edge of the sponge zone. Viscosity may be increased stepwise to as much as 5 or even 10 times its value outside the sponge zone.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The same goes for the viscosity enhancement factor and the damping factor applied to the layer thickness tendency. The damping factor should increase from near-zero at the domain boundary to a value of 1 at the inner edge of the sponge zone. Viscosity may be increased stepwise to as much as 5 or even 10 times its value outside the sponge zone.
 
 ## References
 Browning, G. L. and Kreiss, H.-O., 1982: Initialization of the shallow water equations with open boundaries by the bounded derivative method. _Tellus_, 34, 334-351.
