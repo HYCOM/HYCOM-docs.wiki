@@ -12,7 +12,7 @@ The [HYCOM](https://www.hycom.org/about) consortium is a multi-institutional eff
 | [[About HYCOM\|About-MOM6]] | [[Documentation\|Getting-started]] | [[Contact Info\|Tutorials]] |
 |:-------------------:|:-------------------:|:-------------------:|
 | [[https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/help.png]] | [[https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/database.png]] |[[https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/users.png]] |
-| Introducing HYCOM - background and overview. | Detailed technical documentation and related publications. | Contact Information | 
+| Introduction - background and overview. | Technical documentation & related publications. | Contact Information | 
 
 ## Partnerships
 
