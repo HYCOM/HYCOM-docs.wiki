@@ -35,8 +35,3 @@
 * [[Summary|How-to-contribute#summary]]
 
 **[[Contact Information]]**
-
-* [Obtaining other components](Obtaining-other-components-for-coupled-models)
-* [[Creating your own repository|Create-your-own-repository-of-experiments]]
-* [[Version control with git|Developers-guide#version-control-with-git]]
-* [[Policies|Developers-guide#policies]]
