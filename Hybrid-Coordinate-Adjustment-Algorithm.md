@@ -52,7 +52,7 @@ with ∆p ≡ p<sub>3</sub> − p&770;<sub>2</sub>. The following additional lim
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If layer 1 is the deepest layer with nonzero thickness and it is too light, interface 2 cannot move downward to restore isopycnic conditions and a special algorithm must be executed: Since only interface 1 can be moved, this interface is moved downward to restore isopycnic conditions in layer 1. An “unmixing” algorithm is employed to achieve this goal. The water in layer 1 must be restratified into two sublayers such that the density of the upper sublayer exactly equals the density of layer 0, the density of the lower sublayer is close to the desired reference density, and the density averaged over the two sublayers equals the original layer density. Given
 
-![$image qAlpha$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_qaplha.png)
+![$image qAlpha$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_qalpha.png)
 
 interface 1 is relocated using
 
