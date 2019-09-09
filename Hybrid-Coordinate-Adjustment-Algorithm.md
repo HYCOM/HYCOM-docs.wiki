@@ -2,7 +2,7 @@
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bleck (2002) describes the hybrid vertical coordinate grid generator along with its initial implementation in a global version of HYCOM. The following description also describes the substantial modification to this algorithm that has occurred since then.
 
-## _1. Vertical Coordinate Adjustment in the Open Ocean_
+### _1. Vertical Coordinate Adjustment in the Open Ocean_
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The algorithm controlling the transition between isopycnic and level (_p_) coordinates in the open ocean works as follows: Consider three consecutive isopycnic layers labeled 0, 1, and 2 in a stratified water column where the user has set the minimum thicknesses to d<sub>0</sub>, d<sub>1</sub>, and d<sub>2</sub>, respectively. Suppose that specific volume &alpha;<sub>1</sub> differs from its isopycnic reference value &alpha;&#770;<sub>1</sub> . To restore isopycnic conditions, it is necessary to re-discretize the water column in a manner that preserves the overall height of the column, represented by the integral &int;&alpha;_dp_, while changing &alpha;<sub>1</sub> to &alpha;&#770;<sub>1</sub>. Conservation of the integral requires that one or more layer interfaces must be relocated to different pressure levels. If layer 1 is too dense (&alpha;<sub>1</sub> < &alpha;&#770;<sub>1</sub>), the upper interface is moved upward to μ transfer less-dense water from layer 0 to layer 1. If layer 1 is too light (&alpha;<sub>1</sub> > &alpha;&#770;<sub>1</sub>), the lower interface is moved downward to transfer denser water from layer 2 to layer 1. This method does not work for the model layer in contact with the bottom if it is too light. A special algorithm described below is included to handle this case by extruding water into the layer above.
 
@@ -72,7 +72,7 @@ where ∆<sub>2</sub> = (p<sub>2</sub> − p<sub>1</sub>)/2, and (2) to prevent 
 
 for _T_ and the analogous equation for _S_.
 
-## _2. Effects of Cabbeling and the Nonlinear Equation of State_
+### _2. Effects of Cabbeling and the Nonlinear Equation of State_
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In practice, if _T_ and _S_ are fluxed across the relocated interfaces, then perfect restoration of isopycnic conditions is not possible (&tilde;a<sub>1</sub> &ne; a&#770;<sub>1</sub>) due to the nonlinear equation of state. For this reason, HYCOM allows the user to choose which two of the three thermodynamical variables _T_, _S_, and _a_ are fluxed across the moving interface. In each case, the third variable is calculated using the equation of state. When _a_ is one of the fluxed variables, then cabbeling is not a problem. However, since either _T_ or _S_ are no longer conserved in this case, it is desirable to minimize the negative influence of cabbeling to allow _T_ and _S_ to be fluxed across relocated interfaces. To achieve this, the following iterative procedure is included to insure in most cases that |&tilde;α<sub>1</sub> − α&#770;<sub>1</sub>| is smaller than a prescribed tolerance after applying the grid generator. The new _T_ value that results from raising the interface is
 
@@ -86,7 +86,7 @@ In this step, p&#770;<sub>1</sub> is not permitted to exceed _p_<sub>1</sub>. Th
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Although uncommon, there is a more significant problem that can arise from the nonlinear equation of state when _T_ and _S_ are fluxed across relocated interfaces. During HYCOM development, cabbeling resulting from vertical coordinate adjustment (in conjunction with _T_ and _S_ horizontal advection and diffusion) caused excessive interface relocation in limited regions such as beneath the Mediterranean salt tongue. The nonlinear equation of state can, for certain _T_, _S_ profiles, produce either insignificant density changes or density changes of the wrong sign within a model layer when the grid generator relocates either the upper or lower interface. Repeated application of the grid generator then produces unacceptably large vertical coordinate migration. Code is therefore included in HYCOM to suppress the vertical coordinate adjustment when the change in α<sub>1</sub> does not have the expected sign or when excessive coordinate migration would be necessary to restore isopycnic conditions.
 
-## _3. The Complete Adjustment Algorithm Governing the p-Isopycnic-Sigma Coordinate Transitions_
+### _3. The Complete Adjustment Algorithm Governing the p-Isopycnic-Sigma Coordinate Transitions_
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The complete hybrid coordinate adjustment algorithm in HYCOM also includes the transition between the open-ocean _p_ and isopycnic coordinates to sigma coordinates in shallow water and back to _p_ coordinates in very shallow water. This is implemented in a very simple manner. First, the user specifies the number of model layers _N<sub>s</sub>_ that are to become sigma coordinates along with the absolute minimum thickness δ<sub>min</sub> that is permitted for the sigma coordinates. These are specified in addition to the user-specified open-ocean minimum thicknesses d<sub>k</sub> for layer _k_. The minimum thickness of the sigma coordinates is constant for all model layers and is given by
 
@@ -100,7 +100,7 @@ The full grid generator is then implemented by calculating the following minimum
 
 In a given model layer, the transition to sigma coordinates occurs where the water depth becomes sufficiently shallow to make δ<sub>s</sub> < δ<sub>k</sub>. The transition back to level coordinates occurs where the water depth becomes sufficiently shallow to make δ<sub>s</sub> < δ<sub>min</sub>. Thus, the proper coordinate s min transformation is assured if δ<sub>k</sub> is replaced by δ<sub>k</sub> before executing the vertical coordinate adjustment. Only the upper _N<sub>s</sub>_ layers will transition to sigma coordinates. Deeper layers will collapse to zero thickness at the bottom.
 
-## _4. Implementation Issues_
+### _4. Implementation Issues_
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When the hybrid grid generator is called, it is executed separately at each grid point. Thermodynamical variables are adjusted first at the pressure grid points. Before adjusting the vertical coordinates, the initial one-dimensional profiles of temperature, salinity, and density, plus the one-dimensional array of interface pressures, are saved. If the primary Kraus-Turner mixed layer model is selected, an unmixing algorithm must be performed so that the thermodynamical adjustments are consistent with this model. The model layer containing the mixed layer base is divided into two sublayers, and the mixed layer base is temporarily considered to be an additional vertical coordinate. Thermodynamical variables in the two sublayers are then estimated using the same “unmixing” algorithm that is used in the KTA model.
 
