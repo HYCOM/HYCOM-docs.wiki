@@ -6,7 +6,7 @@
 
 **[[Documentation by George Halliwell]]**
 
-* [[Updating this wiki|How-to-contribute#how-to-update-this-wiki]]
+* [[Updating this wiki](https://www.hycom.org/hycom/documentation)]
 * [[The repository layout|How-to-contribute#understanding-the-repository-layout]]
 * [[Setting up your workspace|How-to-contribute#setting-up-your-working-directory]]
 * [[Making code changes|How-to-contribute#making-code-changes]]
