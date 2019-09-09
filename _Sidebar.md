@@ -1,12 +1,12 @@
 **[[Home]]**
 
-**[[About Us]]**
+**[About Us](https://www.hycom.org/about)**
 
-**[[Documentation]]**
+**[Documentation](https://www.hycom.org/hycom/documentation)**
 
-**[[Documentation by George Halliwell]]**
+**Documentation by George Halliwell**
 
-* [[Updating this wiki](https://www.hycom.org/hycom/documentation)]
+* [[HYCOM Overview]]
 * [[The repository layout|How-to-contribute#understanding-the-repository-layout]]
 * [[Setting up your workspace|How-to-contribute#setting-up-your-working-directory]]
 * [[Making code changes|How-to-contribute#making-code-changes]]
