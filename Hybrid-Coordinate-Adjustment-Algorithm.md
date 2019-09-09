@@ -47,3 +47,31 @@ where ∆<sub>2</sub> is determined from the cushion function
 ![$image 9$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_Eq9.png)
 
 with ∆p ≡ p<sub>3</sub> − p&770;<sub>2</sub>. The following additional limitations are imposed on &tilde;p<sub>2</sub>:
+
+![$image 10$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_Eq10.png)
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If layer 1 is the deepest layer with nonzero thickness and it is too light, interface 2 cannot move downward to restore isopycnic conditions and a special algorithm must be executed: Since only interface 1 can be moved, this interface is moved downward to restore isopycnic conditions in layer 1. An “unmixing” algorithm is employed to achieve this goal. The water in layer 1 must be restratified into two sublayers such that the density of the upper sublayer exactly equals the density of layer 0, the density of the lower sublayer is close to the desired reference density, and the density averaged over the two sublayers equals the original layer density. Given
+
+![$image qAlpha$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_qaplha.png)
+
+interface 1 is relocated using
+
+![$image 11$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_Eq11.png)
+
+Thermodynamical variables in the lower sublayer are then calculated using
+
+![$image 12$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_Eq12.png)
+
+for _T_, and the same equation for _S_ and _a_. (Actually, two of the thermodynamical variables are diagnosed using (12) with the third estimated from the equation of state). The closeness of lower sublayer density to the reference density is sacrificed if necessary to achieve two goals: (1) to prevent the thickness of layer 1 from decreasing by more than 50% using
+
+![$image 13$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_Eq13.png)
+
+where ∆<sub>2</sub> = (p<sub>2</sub> − p<sub>1</sub>)/2, and (2) to prevent runaway changes in _T_ and _S_ using
+
+![$image 14$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_Eq14.png)
+
+for _T_ and the analogous equation for _S_.
+
+## _2. Effects of Cabbeling and the Nonlinear Equation of State_
+
+In practice, if _T_ and _S_ are fluxed across the relocated interfaces, then perfect restoration of isopycnic conditions is not possible (&tilde;a<sub>1</sub> &ne; &#770;a<sub>1</sub>) due to the nonlinear equation of state. For this °μ p1 = min(p1, p2 − ∆2), (13) where ∆ =(p − p )/2, and (2) to prevent runaway changes in T and S using 221 11 reason, HYCOM allows the user to choose which two of the three thermodynamical variables T , S , and a are fluxed across the moving interface. In each case, the third variable is calculated using the equation of state. When a is one of the fluxed variables, then cabbeling is not a problem. However, since either T or S are no longer conserved in this case, it is desirable to minimize the negative influence of cabbeling to allow T and S to be fluxed across relocated interfaces. To achieve this, the following iterative procedure is included to insure in most cases °μ that α1 − α1   is smaller than a prescribed tolerance after applying the grid generator. The new T value that results from raising the interface is
