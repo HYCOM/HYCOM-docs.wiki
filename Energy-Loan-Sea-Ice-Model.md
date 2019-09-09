@@ -18,11 +18,11 @@
 
 which yields
 
-![$image Eq1$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/8_ELM/ELM_eq1.png)
+![$image Eq1$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/8_ELM/ELM_Eq1.png)
 
 To make this formula applicable in situations where _F_<sub>air</sub> is a mixture of sensible, latent, and radiative heat fluxes, the expressions _aT_<sub>i</sub> − _aT_<sub>i</sub> and _bT_<sub>i</sub> − _bT_<sub>i</sub> are added to the numerator of (1), then the original definitions of _F_<sub>air</sub> and _F_<sub>ice</sub> are substituted:
 
-![$image Eq2$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/8_ELM/ELM_eq2.png)
+![$image Eq2$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/8_ELM/ELM_Eq2.png)
 
 The new temperature obviously must not be allowed to exceed the freezing point until the ice has melted completely.
 
@@ -32,7 +32,7 @@ The new temperature obviously must not be allowed to exceed the freezing point u
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finally, a statement is needed to relate the rate of energy borrowing or repaying to the “composite” atmospheric heat flux:
 
-![$image Eq3$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/8_ELM/ELM_eq3.png)
+![$image Eq3$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/8_ELM/ELM_Eq3.png)
 
 where _F_<sub>opw</sub> is the thermal energy flux over open water and _c_ is the fractional ice coverage. As opw defined in (3), _F_ is the energy flux felt by the ocean irrespective of the presence of ice. In other words, we assume that the energy flux between the atmosphere and ice, _F_<sub>ice</sub>, equals the energy ice flux between ice and ocean. This assumption is compatible with the steady state (zero heat flux divergence) made to derive (2).
 
