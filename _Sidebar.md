@@ -14,7 +14,7 @@
 * [[Contributing|How-to-contribute#contributing-changes-to-the-noaa-gfdl-repository]]
 * [[Summary|How-to-contribute#summary]]
 
-**[[Documentation by Alan Wallcraft]]**
+**Documentation by Alan Wallcraft**
 
 * [[Updating this wiki|How-to-contribute#how-to-update-this-wiki]]
 * [[The repository layout|How-to-contribute#understanding-the-repository-layout]]
@@ -24,7 +24,7 @@
 * [[Contributing|How-to-contribute#contributing-changes-to-the-noaa-gfdl-repository]]
 * [[Summary|How-to-contribute#summary]]
 
-**[[Documentation by Users]]**
+**Documentation by Users**
 
 * [[Updating this wiki|How-to-contribute#how-to-update-this-wiki]]
 * [[The repository layout|How-to-contribute#understanding-the-repository-layout]]
