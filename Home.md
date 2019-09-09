@@ -9,7 +9,7 @@ The [HYCOM](https://www.hycom.org/about) consortium is a multi-institutional eff
 
 ## Quick navigation
 
-| [[About HYCOM\|About-MOM6]] | [[Documentation\|Getting-started]] | [[Contact Info\|Tutorials]] |
+| [About Us](https://www.hycom.org/about) | [Documentation](https://www.hycom.org/hycom/documentation) | [Contact Info](https://www.hycom.org/contact-info) |
 |:-------------------:|:-------------------:|:-------------------:|
 | [[https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/help.png]] | [[https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/database.png]] |[[https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/users.png]] |
 | Introduction - background and overview. | Technical documentation & related publications. | Contact Information | 
