@@ -16,7 +16,8 @@ The [HYCOM](https://www.hycom.org/about) consortium is a multi-institutional eff
 
 ## Partnerships
 
-The partnership members are
+The partnership members are:
+
 * the Florida State University Center for Ocean-Atmospheric Prediction Studies (FSU/COAPS)
 * the University of Miami Rosenstiel School of Marine and Atmospheric Science (UM/RSMAS)
 * the Naval Research Laboratory/Stennis Space Center (NRL/STENNIS)
