@@ -41,7 +41,7 @@
 * [HYCOM Code Development (HYCOM 2.1.03)](https://www.hycom.org/attachments/066_HYCOM%202.1.03_code.pdf)
 * [HYCOM Model 2.1 (HYCOM 2.1.03)](https://www.hycom.org/attachments/066_HYCOM%202.1.03_model.ps)
 * [HYCOM Model 2.0.01 (HYCOM 2.0.01)](https://www.hycom.org/attachments/066_HYCOM%202.0.01.ps)
-* [HYCOM Model Development (HYCOM 1.08)](https://www.hycom.org/attachments/066_HYCOM%201.08.ps
+* [HYCOM Model Development (HYCOM 1.08)](https://www.hycom.org/attachments/066_HYCOM%201.08.ps)
 
 **Documentation by Users**
 
