@@ -1,0 +1,11 @@
+<h1 align="center"> The Price-Weller-Pinkel Dynamical Instability Model </h1>
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Price-Weller-Pinkel (PWP) vertical mixing model (Price et al., 1986) has been adapted to provide vertical mixing in HYCOM. The PWP algorithm is executed at p grid points where thermodynamical variables are mixed. To perform these calculations, momentum components are horizontally interpolated to the p points. After the thermodynamical variables have been mixed at the p points, a special algorithm described below is executed to perform momentum mixing at the u,v grid points.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The first step is to apply the surface boundary conditions. Surface momentum fluxes are applied when the momentum equation is solved, with the surface fluxes acting to accelerate the water in model layer 1 only. When the PWP subroutine is called, the surface fluxes of heat and mass are distributed over model layer 1 except for penetrating shortwave radiation, which is distributed over multiple layers. If static instability is present near the ocean surface after applying the surface fluxes, it is relieved as follows: If model layer 2 is less dense that layer 1, the water in both layers is completely mixed. If the water in layer 3 is less dense than this mixed water, it is completely mixed with the water from layers 1 and 2. This process is repeated until a model layer is encountered that is denser than the mixed water above.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;An initial diagnosis of mixed layer depth is performed next. Moving down from the surface, the mixed layer depth is set to the depth of the first interface across which the density jump exceeds a prescribed value. The mixed layer base always resides on a model interface in the PWP model. All model variables on p grid points, including the interpolated momentum components, are homogenized within the mixed layer.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To perform bulk Richardson number mixing, this number is calculated using
+
+![$image 1$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/16_PWP/PWP_Eq1.png)
