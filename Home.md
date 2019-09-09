@@ -16,4 +16,31 @@ The [HYCOM](https://www.hycom.org/about) consortium is a multi-institutional eff
 
 ## Partnerships
 
-The partnership members are the Florida State University Center for Ocean-Atmospheric Prediction Studies (FSU/COAPS), the University of Miami Rosenstiel School of Marine and Atmospheric Science (UM/RSMAS), the Naval Research Laboratory/Stennis Space Center (NRL/STENNIS), the Naval Oceanographic Office (NAVOCEANO), the Fleet Numerical Meteorology and Oceanography Center (FNMOC), the Naval Research Laboratory/Monterey (NRL/MONTEREY), the National Oceanographic and Atmospheric Administration/National Centers for Atmospheric Prediction/Marine Modeling and Analysis Branch (NOAA/NCEP/MMAB), the NOAA National Ocean Service (NOAA/NOS), the NOAA Atlantic Oceanographic and Meteorological Laboratory (NOAA/AOML), the NOAA Pacific Marine Environmental Laboratory (NOAA/PMEL), Planning Systems Inc., Los Alamos National Laboratory (LANL), Service Hydrographique et Océanographique de la Marine(SHOM), Laboratoire des Ecoulements Géophysiques et Industriels (LEGI), The Open Source Project for a Network Data Access Protocol (OPeNDAP), the University of North Carolina (UNC), Rutgers University, the University of South Florida (USF), Fugro-GEOS/Ocean Numerics, Horizon Marine Inc., Roffer's Ocean Fishing Forecasting Service Inc. (ROFFS), Orbimage, Shell Oil Company, ExxonMobil Corp., the NOAA/National Weather Service/Tropical Prediction Center (NOAA/NWS/TPC), the NOAA/National Weather Service/Ocean Prediction Center (NOAA/NWS/OPC), the University of Michigan, and the University of the Virgin Islands (UVI).
+The partnership members are
+* the Florida State University Center for Ocean-Atmospheric Prediction Studies (FSU/COAPS)
+* the University of Miami Rosenstiel School of Marine and Atmospheric Science (UM/RSMAS)
+* the Naval Research Laboratory/Stennis Space Center (NRL/STENNIS)
+* the Naval Oceanographic Office (NAVOCEANO)
+* the Fleet Numerical Meteorology and Oceanography Center (FNMOC)
+* the Naval Research Laboratory/Monterey (NRL/MONTEREY)
+* the National Oceanographic and Atmospheric Administration/National Centers for Atmospheric Prediction/Marine Modeling and Analysis Branch (NOAA/NCEP/MMAB)
+* the NOAA National Ocean Service (NOAA/NOS)
+* the NOAA Atlantic Oceanographic and Meteorological Laboratory (NOAA/AOML)
+* the NOAA Pacific Marine Environmental Laboratory (NOAA/PMEL)
+* Planning Systems Inc., Los Alamos National Laboratory (LANL)
+* Service Hydrographique et Océanographique de la Marine(SHOM)
+* Laboratoire des Ecoulements Géophysiques et Industriels (LEGI)
+* The Open Source Project for a Network Data Access Protocol (OPeNDAP)
+* the University of North Carolina (UNC)
+* Rutgers University
+* the University of South Florida (USF)
+* Fugro-GEOS/Ocean Numerics
+* Horizon Marine Inc.
+* Roffer's Ocean Fishing Forecasting Service Inc. (ROFFS)
+* Orbimage
+* Shell Oil Company
+* ExxonMobil Corp.
+* the NOAA/National Weather Service/Tropical Prediction Center (NOAA/NWS/TPC)
+* the NOAA/National Weather Service/Ocean Prediction Center (NOAA/NWS/OPC)
+* the University of Michigan
+* the University of the Virgin Islands (UVI).
