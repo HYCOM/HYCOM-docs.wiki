@@ -47,4 +47,4 @@
 * [[HYCOM for Dummies (ATL)]]
 * [[HYCOM for Dummies (BB86)]]
 
-**[[Contact Information]]**
+**[Contact Information](https://www.hycom.org/contact-info)**
