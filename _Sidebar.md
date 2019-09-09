@@ -29,22 +29,23 @@
 
 **Documentation by Alan Wallcraft**
 
-* [[HYCOM and Navy ESPC Future High Performance Computing Needs]]
-* [[New Features of HYCOM 2015]]
-* [[New Features of HYCOM 2013]]
-* [[New Features of HYCOM 2011]]
-* [[New Features of HYCOM 2009]]
-* [[New Features of HYCOM (HYCOM 2.2) '05]]
-* [[HYCOM Code Development (HYCOM 2.2) '04]]
-* [[HYCOM Model Development (HYCOM 2.1.03)]]
-* [[HYCOM Code Development (HYCOM 2.1.03)]]
-* [[HYCOM Model 2.1 (HYCOM 2.1.03)]]
-* [[HYCOM Model 2.0.01 (HYCOM 2.0.01)]]
-* [[HYCOM Model Development (HYCOM 1.08)]]
+* [HYCOM and Navy ESPC Future High Performance Computing Needs](https://www.hycom.org/attachments/066_talk_COAPS_17a.pdf)
+* [New Features of HYCOM 2015](https://www.hycom.org/attachments/066_wallcraft_new-features-of-hycom_lom-2015.pdf)
+* [New Features of HYCOM 2013](https://www.hycom.org/attachments/066_wallcraft_new-features-of-hycom_lom-2013.pdf)
+* [New Features of HYCOM 2011](https://www.hycom.org/attachments/066_wallcraft_new-features-of-hycom_lom-2011.pdf)
+* [New Features of HYCOM 2009](https://www.hycom.org/attachments/066_talk_hycom_09a.pdf)
+* [New Features of HYCOM (HYCOM 2.2)](https://www.hycom.org/attachments/066_HYCOM%202.2_features.pdf)
+* [HYCOM Code Development (HYCOM 2.2) '05](https://www.hycom.org/attachments/066_HYCOM%202.2_code_devel_2.pdf)
+* [HYCOM Code Development (HYCOM 2.2) '04](https://www.hycom.org/attachments/066_HYCOM%202.2_code_devel.pdf)
+* [HYCOM Model Development (HYCOM 2.1.03)](https://www.hycom.org/attachments/066_HYCOM%202.1.03_model_devel.pdf)
+* [HYCOM Code Development (HYCOM 2.1.03)](https://www.hycom.org/attachments/066_HYCOM%202.1.03_code.pdf)
+* [HYCOM Model 2.1 (HYCOM 2.1.03)](https://www.hycom.org/attachments/066_HYCOM%202.1.03_model.ps)
+* [HYCOM Model 2.0.01 (HYCOM 2.0.01)](https://www.hycom.org/attachments/066_HYCOM%202.0.01.ps)
+* [HYCOM Model Development (HYCOM 1.08)](https://www.hycom.org/attachments/066_HYCOM%201.08.ps
 
 **Documentation by Users**
 
-* [[HYCOM for Dummies (ATL)]]
-* [[HYCOM for Dummies (BB86)]]
+* [HYCOM for Dummies (ATL)](https://www.hycom.org/attachments/349_HYCOM_for_Dummies_2011.pdf)
+* [HYCOM for Dummies (BB86)](https://www.hycom.org/attachments/349_BB86_for_dummies.pdf)
 
 **[Contact Information](https://www.hycom.org/contact-info)**
