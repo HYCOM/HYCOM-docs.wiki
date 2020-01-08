@@ -16,7 +16,7 @@ Since the weight assigned to p2 is negative, (1) will not necessarily yield a so
 
 where ∆<sub>0</sub> is a specified minimum layer thickness. Of course, moving the interface to &tilde;p instead of p&#770; no longer permits isopycnic conditions to be restored.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Following Bleck and Benjamin (1993), the user chooses the absolute minimum thickness δ<sub>0</sub>. The actual minimum thickness ∆<sub>0</sub> is then calculated in a manner that insures a smooth transition between the isopycnic and non-isopycnic domains. The function ∆<sub>0</sub> is determined by a μ continuously differentiable “cushion” function, which for large positive arguments ∆_p_ ≡ p&#770;<sub>1</sub> − p<sub>0</sub> returns the argument ∆_p_ (meaning that &tilde;p<sub>1</sub> = p&#770;<sub>1</sub>) and for large negative arguments returns δ<sub>0</sub>:
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Following Bleck and Benjamin (1993), the user chooses the absolute minimum thickness δ<sub>0</sub>. The actual minimum thickness ∆<sub>0</sub> is then calculated in a manner that insures a smooth transition between the isopycnic and non-isopycnic domains. The function ∆<sub>0</sub> is determined by a μ continuously differentiable “cushion” function, which for large positive arguments ∆p ≡ p&#770;<sub>1</sub> − p<sub>0</sub> returns the argument ∆p (meaning that &tilde;p<sub>1</sub> = p&#770;<sub>1</sub>) and for large negative arguments returns δ<sub>0</sub>:
 
 ![$image 3$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/7_HCAA/HCAA_Eq3.png)
 
