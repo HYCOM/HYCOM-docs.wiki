@@ -10,6 +10,60 @@
 
 ## The Horizontal Pressure Gradient Force in Generalized Coordinates
 
-Inahydrostaticfluid(∂φ/∂s=−α∂p/∂s),whereφ isthegeopotential,αisthespecific volume, and s is the generalized vertical coordinate, the layer mass-weighted PGF satisfies
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Inahydrostaticfluid(∂φ/∂s=−α∂p/∂s),whereφ isthegeopotential,αisthespecific volume, and s is the generalized vertical coordinate, the layer mass-weighted PGF satisfies
 
-![$image 1$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_ME/ME_Eq1.png)
+![$image 1$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq1.png)
+
+The three-dimensional gradient form on the right indicates that only boundary forces can cause net accelerations of the fluid system. This has well known implications for vortex spinup and spindown. Given that the curl of the right side of (1) reduces to
+
+![$image part$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_partdiv.png)
+
+the interface pressure torques governing vortex spinup and spindown in individual _s_ coordinate layers have the form (∇<sub>s</sub> × _p_∇<sub>s</sub>φ). It is important to preserve these properties when numerically solving the fluid dynamics equations.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is therefore necessary to find a finite-difference expression for the PGF term [α∇<sub>s</sub>_p_ + ∇<sub>s</sub>φ] in the horizontal momentum equation that can, after multiplication by layer pressure thickness, be transformed by finite difference operations into an analog of the right side of (1). To illustrate this, the x component of the rightmost term of (1) is written in the simplest possible, and thus plausible, form δs(p<sup>-x</sup>δ<sub>-x</sub>φ). Finite difference product differentiation rules allow this to be expanded as follows:
+
+![$image Sigma$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Sigma.png)
+
+A finite difference equation analogous to (1) is obtained by rearranging terms and adding the analogous equation for the y component:
+
+![$image alphaSigma$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_alphaSigma.png)
+
+To preserve the conservation properties expressed by (1), the finite-difference PGF term must be evaluated in the form
+
+![$image alphaDelt$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq2.png)
+
+The salient result of this analysis is that writing the undifferentiated factor α in the PGF formula as simply α<sup>-x</sup> or α<sup>-y</sup> can lead to spurious momentum and vorticity generation. To avoid this pitfall, α must be weighted by layer thickness in the PGF formula.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For use in isopycnic or quasi-isopycnic models, it is convenient to express the PGF in terms of the Montgomery potential _M_ = φ + _p_α . The proper finite difference analog of _M_ in a staggered vertical grid (_p_ and φ carried on layer interfaces and α carried within layers) is
+
+![$image M=supS+alphapsups$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_M.png)
+
+The identity δ<sub>s</sub>(αp<sup>s</sup>) = αδ<sub>s</sub>p<sup>s</sup> + pδ<sub>s</sub>α enables the _s_ derivative of _M_ to be expanded into
+
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Sigmasubs.png)
+
+from which the finite difference analogs of the two common forms of the hydrostatic equation can be extracted:
+
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_partM.png)
+
+The x component of (2) becomes
+
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq4.png)
+
+Making use of the relation
+
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_ABsupx.png)
+
+where δ'<sub>x</sub> represents the difference between two neighboring grid points; i.e., δ'<sub>x</sub> = ∆xδ<sub>x</sub>, the term within square brackets in (3) can be expanded into
+
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq4.png)
+
+The above expression involves a total of four _p_ points located one grid distance ∆x apart on two consecutive _s_ surfaces. Substantial simplification is possible by labeling the four grid points as
+
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq5.png)
+
+With a modest amount of algebra, the term within square brackets in (3) reduces to
+
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq6.png)
+
+Substitution of this expression inside the brackets of (3) yields the sought-after expression for the _x_ component of the PGF force. An analogous can be derived for the _y_ component.
