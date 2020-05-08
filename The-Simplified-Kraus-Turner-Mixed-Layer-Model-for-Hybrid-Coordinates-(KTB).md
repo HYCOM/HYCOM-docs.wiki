@@ -10,7 +10,7 @@ where _p<sub>k</sub>_, _p<sub>k+1</sub>_ are the upper and lower interface press
 
 ![$image 2$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/KTB/KTB_Eq_2.png)
 
-Assignment of temperature/salinity values for the depth interval (0, _p<sub>k+1</sub>_) follows the above philosophy of assuming homogeneity between the surface and _p<sub>m</sub>_ . With the mixed layer depth already determined by (1), lower sublayer values of temperature and salinity follow from the requirement that their column integrals be invariant during the redistribution process. Specifically, we set _T<sub>up</sub> = T&#x304;_ and _S<sub>up</sub> = S&#x304;_ , where the overbar again indicates the average over layers _k_ through _k−1_. The lower sublayer values become
+Assignment of temperature/salinity values for the depth interval (0, _p<sub>k+1</sub>_) follows the above philosophy of assuming homogeneity between the surface and _p<sub>m</sub>_ . With the mixed layer depth already determined by (1), lower sublayer values of temperature and salinity follow from the requirement that their column integrals be invariant during the redistribution process. Specifically, we set _T<sub>up</sub> = T&#x305;_ and _S<sub>up</sub> = S&#x305;_ , where the overbar again indicates the average over layers _k_ through _k−1_. The lower sublayer values become
 
 ![$image 3$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/KTB/KTB_Eq_3.png)
 
