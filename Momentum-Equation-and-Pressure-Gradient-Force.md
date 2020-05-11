@@ -18,9 +18,9 @@ The three-dimensional gradient form on the right indicates that only boundary fo
 
 ![$image part$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_partdiv.png)
 
-the interface pressure torques governing vortex spinup and spindown in individual _s_ coordinate layers have the form (∇<sub>s</sub> × _p_∇<sub>s</sub>φ). It is important to preserve these properties when numerically solving the fluid dynamics equations.
+the interface pressure torques governing vortex spinup and spindown in individual _s_ coordinate layers have the form (_∇<sub>s</sub> × p∇<sub>s</sub>φ_). It is important to preserve these properties when numerically solving the fluid dynamics equations.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is therefore necessary to find a finite-difference expression for the PGF term [α∇<sub>s</sub>_p_ + ∇<sub>s</sub>φ] in the horizontal momentum equation that can, after multiplication by layer pressure thickness, be transformed by finite difference operations into an analog of the right side of (1). To illustrate this, the x component of the rightmost term of (1) is written in the simplest possible, and thus plausible, form δs(p<sup>-x</sup>δ<sub>-x</sub>φ). Finite difference product differentiation rules allow this to be expanded as follows:
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is therefore necessary to find a finite-difference expression for the PGF term [_α∇<sub>s</sub>p + ∇<sub>s</sub>φ_] in the horizontal momentum equation that can, after multiplication by layer pressure thickness, be transformed by finite difference operations into an analog of the right side of (1). To illustrate this, the x component of the rightmost term of (1) is written in the simplest possible, and thus plausible, form _δs(p&#x305;<sup>x</sup>δ<sub>x</sub>φ)_. Finite difference product differentiation rules allow this to be expanded as follows:
 
 ![$image Sigma$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Sigma.png)
 
@@ -32,13 +32,13 @@ To preserve the conservation properties expressed by (1), the finite-difference 
 
 ![$image alphaDelt$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq2.png)
 
-The salient result of this analysis is that writing the undifferentiated factor α in the PGF formula as simply α<sup>-x</sup> or α<sup>-y</sup> can lead to spurious momentum and vorticity generation. To avoid this pitfall, α must be weighted by layer thickness in the PGF formula.
+The salient result of this analysis is that writing the undifferentiated factor α in the PGF formula as simply _α&#x305;<sup>x</sup>_ or _α&#x305;<sup>y</sup>_ can lead to spurious momentum and vorticity generation. To avoid this pitfall, α must be weighted by layer thickness in the PGF formula.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For use in isopycnic or quasi-isopycnic models, it is convenient to express the PGF in terms of the Montgomery potential _M_ = φ + _p_α . The proper finite difference analog of _M_ in a staggered vertical grid (_p_ and φ carried on layer interfaces and α carried within layers) is
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For use in isopycnic or quasi-isopycnic models, it is convenient to express the PGF in terms of the Montgomery potential _M = φ + pα_ . The proper finite difference analog of _M_ in a staggered vertical grid (_p_ and φ carried on layer interfaces and α carried within layers) is
 
 ![$image M=supS+alphapsups$](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_M.png)
 
-The identity δ<sub>s</sub>(αp<sup>s</sup>) = αδ<sub>s</sub>p<sup>s</sup> + pδ<sub>s</sub>α enables the _s_ derivative of _M_ to be expanded into
+The identity <img src="https://github.com/HYCOM/HYCOM-docs/blob/master/Images/14_MB/MB_Img_1.png" width="200" /> enables the _s_ derivative of _M_ to be expanded into
 
 ![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Sigmasubs.png)
 
