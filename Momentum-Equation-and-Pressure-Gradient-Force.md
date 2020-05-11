@@ -64,6 +64,6 @@ The above expression involves a total of four _p_ points located one grid distan
 
 With a modest amount of algebra, the term within square brackets in (3) reduces to
 
-![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq6.png)
+![$image $](https://raw.githubusercontent.com/HYCOM/HYCOM-docs/master/Images/14_MB/MB_Eq_6.png)
 
 Substitution of this expression inside the brackets of (3) yields the sought-after expression for the _x_ component of the PGF force. An analogous can be derived for the _y_ component.
